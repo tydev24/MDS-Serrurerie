@@ -1,0 +1,23 @@
+import { Header } from "@/components/header"
+import { HeroSection } from "@/components/hero-section"
+import { ServicesSection } from "@/components/services-section"
+import { AboutSection } from "@/components/about-section"
+import { GallerySection } from "@/components/gallery-section"
+import { ContactSection } from "@/components/contact-section"
+import { Footer } from "@/components/footer"
+
+export default function HomePage() {
+  return (
+    <main className="min-h-screen">
+      <Header />
+      <div className="pt-20 md:pt-24">
+        <HeroSection />
+        <ServicesSection />
+        <AboutSection />
+        <GallerySection />
+        <ContactSection />
+      </div>
+      <Footer />
+    </main>
+  )
+}
